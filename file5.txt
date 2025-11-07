@@ -1,1 +1,2 @@
 hello git diff 
+welcome to git diff
